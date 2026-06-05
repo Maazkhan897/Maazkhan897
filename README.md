@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Maaz Khan
 
-<!--
-**Maazkhan897/Maazkhan897** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Artificial Intelligence student at COMSATS University Islamabad (5th Semester)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+
+I am an AI/ML student focused on building practical intelligent systems using machine learning and computer vision. I enjoy turning concepts into real-world applications through projects and continuous learning.
+
+---
+
+## 📚 Skills & Coursework
+
+* Programming: Python, Java, C++
+* Core CS: Data Structures & Algorithms, OOP, Databases
+* AI/ML: Machine Learning, Artificial Intelligence, Computer Vision
+* Web: HTML, CSS, JavaScript, PHP
+
+---
+
+## 🤖 Currently Learning
+
+* Agentic AI (PIAIC – Quarter 1)
+
+---
+
+## 🚀 Interests
+
+AI/ML systems, Computer Vision, and intelligent AI agents
+
+---
+
+## 📫 Contact
+
+Open to collaboration, learning opportunities, and AI-based projects
